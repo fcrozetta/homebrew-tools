@@ -1,8 +1,8 @@
 class KittyConfig < Formula
   desc "Personal kitty terminal configuration"
   homepage "https://github.com/fcrozetta/kitty-config"
-  url "https://github.com/fcrozetta/kitty-config/archive/refs/tags/0.0.17.tar.gz"
-  sha256 "de24cefe4aa25a8591f548f5f3989d61cfb8056bd7a84d9bcce6431a7aee838e"
+  url "https://github.com/fcrozetta/kitty-config/archive/refs/tags/0.0.18.tar.gz"
+  sha256 "f03590c2b4264266077d81edd756c4cff6f0566ddf537c14dc3effff28469a4e"
   license "MIT"
 
   depends_on :macos
